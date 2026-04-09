@@ -6,3 +6,9 @@
 >
   color-ut works!
 </p>
+
+@if (!authService.isAuthentified()) {
+  <div data-testid="divauth">You can Login</div>
+} @else {
+  <div data-testid="divauth">You can Logout</div>
+}

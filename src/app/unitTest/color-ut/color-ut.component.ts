@@ -1,4 +1,5 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
+import { AuthService } from '../authService/auth.service';
 
 @Component({
   selector: 'app-color-ut',
@@ -7,7 +8,7 @@ import { Component, signal } from '@angular/core';
 })
 export class ColorUtComponent {
   divColor = signal('red');
-
+  authService = inject(AuthService);
   /**
    * It change the div backgound color
    *
