@@ -1,5 +1,7 @@
+import {describe, test, expect} from 'vitest';
+
 describe("AuthService", () => {
-  it('should work', () => {
+  test('should work', () => {
     expect(1).toBe(1);
   });
 });

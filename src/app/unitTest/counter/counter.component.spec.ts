@@ -2,6 +2,7 @@ import { ComponentFixture, TestBed } from "@angular/core/testing";
 import { CounterComponent } from "./counter.component";
 import { DebugElement } from "@angular/core";
 import { By } from "@angular/platform-browser";
+import {describe, test, expect} from 'vitest';
 
 describe("CounterComponent", () => {
   let component: CounterComponent;
@@ -17,19 +18,19 @@ describe("CounterComponent", () => {
     // fixture.detectChanges();
   });
 
-  it("CounterComponent exist", () => {
+  test("CounterComponent exist", () => {
     expect(component).toBeTruthy();
   });
 
-  fit('Should start with 0 when not passing input', () => {
+  test('Should start with 0 when not passing input', () => {
     expect(component.count()).toBe(0);
   });
 
-  fit('Should start with the input value when passing input', () => {
+  test('Should start with the input value when passing input', () => {
     expect(1).toBe(1);
   });
 
-  fit('Should start with the input value when passing input', () => {
+  test('Should start with the input value when passing input', () => {
     expect(1).toBe(1);
   });
 });

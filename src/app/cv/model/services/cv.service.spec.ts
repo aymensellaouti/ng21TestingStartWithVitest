@@ -1,15 +1,15 @@
 
-
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { CvService } from './cv.service';
 import { TestBed } from '@angular/core/testing';
 import { Cv } from '../cv';
 import { APP_API } from '../../../config/api.config';
-import { DATA_CV_TEST } from '../../../unitTest/fixtures/cvs-data.test';
+import { DATA_CV_TEST } from '../../../unitTest/fixtures/cvs-data';
 import { provideHttpClient } from '@angular/common/http';
+import {describe, test, expect, it} from 'vitest';
 
 
-fdescribe('Cv Service', () => {
+describe('Cv Service', () => {
   let cvService: CvService;
   let http : HttpTestingController;
   let cvs: Cv[] = [];
@@ -25,7 +25,7 @@ fdescribe('Cv Service', () => {
     http = TestBed.inject(HttpTestingController);
   })
 
-  it('should return all cvs', () => {
+  test('should return all cvs', () => {
     /*
     Appelez la méthode testée qui envoie des requêtes HTTP.
 
